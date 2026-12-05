@@ -1,52 +1,65 @@
 # Trois publicités pour AMOS Nancy, rentrée 2027-2028
 
-Trois films complémentaires, chacun avec son rôle :
+Version 2 : uniquement AMOS Nancy, pensée pour deux cibles.
 
-| Film | Rôle | Cible principale | Formats |
-|---|---|---|---|
-| 1. Motion design | Attirer l'œil, porter le message IA | Lycéens sur les réseaux | 9:16 et 16:9, 30 s |
-| 2. Classique | Montrer tout ce qu'on vit à AMOS, rassurer | Lycéens et parents, salons, portes ouvertes | 16:9, 60 s, et découpe 9:16 |
-| 3. Signature | Créer l'émotion et la différence | Tout le monde, film « image » de Nancy | 16:9 et 9:16, 45 s |
+## Les cibles
 
-## Film 1 : « Le terrain de demain » (motion design)
+| Cible | Ce qu'elle vit | Ce qu'elle veut entendre |
+|---|---|---|
+| Lycéens de terminale | Parcoursup, attente, peur de ne pas avoir de place ou de subir une filière | « Tu choisis, tu n'attends pas qu'on choisisse pour toi » |
+| Étudiants post-bac en réorientation | Première année subie (fac, BTS, prépa), impression de perdre son temps | « Tu ne perds pas une année » : rentrée décalée en janvier |
 
-Un ballon stylisé, repris du logo AMOS, roule sur un terrain en verre liquide vert AMOS. À chaque rebond sur le tempo, une ligne du terrain se transforme en un élément du parcours :
-- la ligne médiane devient la frise « Bac+3 → Bac+5 » ;
-- le rond central devient un réseau de points lumineux : « 1 500 entreprises partenaires » ;
-- les lignes de touche s'étirent en flux de données : « IA & Sport Business » ;
-- le but s'ouvre comme une porte : « Alternance dès la 3e année ».
+## Les arguments d'AMOS repris dans les pubs
 
-Le terrain se replie ensuite en forme de carte : la France, puis la Lorraine, puis un point lumineux sur Nancy. Le ballon finit sa course dans le logo AMOS.
+Tous viennent de leur site ou de leur TikTok :
+- **Hors Parcoursup** : admission directe sur dossier et concours AMOS. Leur vidéo « Hors Parcoursup » a fait 3,2 M de vues.
+- **Rentrée décalée en janvier**, « sans perdre une année ». Leur vidéo sur ce sujet a fait 7 M de vues, leur record.
+- **À Nancy** :
+  - un Bachelor IA & Sport Business et un MSc AI for Sports, qui ouvrent en septembre 2027 ;
+  - des partenaires locaux : SLUC Nancy Basket, AS Nancy Lorraine, VNVB, FC Metz ;
+  - un campus en plein centre, à 5 minutes de la gare ;
+  - la 2e ville de France en densité d'étudiants, à une heure du Luxembourg et de l'Allemagne.
+- **Le terrain plutôt que l'amphi** :
+  - des projets réels avec les clubs (pitch devant le SLUC et l'ASNL) ;
+  - les jours de match au FC Metz ;
+  - l'alternance dès la 3e année, avec des études financées.
+- **Des garanties pour les parents** : 85 % d'insertion, titres RNCP reconnus par l'État.
 
-Fin : « Toujours un coup d'avance · AMOS Nancy · Rentrée septembre 2027 ».
+## Pub 1 : « Hors Parcoursup » (motion design, 30 s, cible lycéens)
 
-- Style : 3D en relief, verre et glace, vert `#18774A`, bleu nuit `#202060`, fond quasi noir, Helvetica Neue.
-- Atout : rien n'existe de tel sur leur compte, qui ne contient que des vidéos filmées. C'est 100 % fait par nous, sans dépendre de leurs rushes.
+Écran noir, interface en verre façon Parcoursup : « En attente… », « Position 4 312 », une barre de chargement qui n'avance pas. Les vœux défilent en liste grise.
 
-## Film 2 : « Une année à AMOS Nancy » (classique)
+Sur le premier coup de basse, l'interface se fissure comme de la glace et vole en éclats. Derrière apparaît Nancy en verre liquide vert AMOS : la place Stanislas, la gare, puis le campus rue Notre-Dame qui s'allume. Les arguments arrivent en volumes 3D sur le tempo :
+- Admission directe ;
+- Bachelor IA & Sport Business ;
+- Projets avec le SLUC, l'ASNL, le VNVB ;
+- Alternance dès la 3e année.
 
-On suit une année scolaire, de septembre à juin, en images réelles :
-- **Septembre** : arrivée gare de Nancy, place Stanislas, premier jour au campus rue Notre-Dame, intégration (cohésion, foot bulles).
-- **Automne** : cours et masterclass avec des pros, premiers « Sport Deep Dive » (pitch devant le SLUC, l'ASNL, le VNVB).
-- **Hiver** : expériences pédagogiques, jours de match au FC Metz (billetterie, fan zone, mascotte), stage.
-- **Printemps** : semestre ou séminaire à l'étranger (Madrid, Valencia, Londres), grands événements partenaires (Roland-Garros, Tour de France).
-- **Juin** : remise des diplômes au Parc des Princes.
+Fin : « Ton avenir n'attend pas de réponse · AMOS Nancy · Candidatures ouvertes ».
 
-Textes discrets en pied d'image, un par chapitre (« Septembre · L'intégration », etc.), puis les chiffres clés à la fin : 85 % d'insertion, titres RNCP, alternance dès la 3e année.
+## Pub 2 : « Je ne perds pas une année » (classique, 45 s, cible réorientation)
 
-- Matière : leurs vidéos TikTok (Nancy, Metz, Strasbourg, Parc des Princes), la vidéo drone du campus, plus des plans de Nancy à tourner ou à récupérer.
-- Atout : c'est le film que l'école peut passer en boucle aux portes ouvertes et aux salons.
+Première moitié, couleurs froides, plans fixes : un étudiant en amphi bondé décroche, regarde des highlights sur son téléphone, coche des jours sur un calendrier de novembre. Voix off ou texte : « Septembre, je pensais avoir fait le bon choix ».
 
-## Film 3 : « Toi, dans trois ans » (signature)
+Bascule en janvier : il pousse la porte du campus AMOS Nancy. Les couleurs reviennent, le montage s'accélère sur la musique avec de vraies images AMOS :
+- le pitch devant les clubs nancéiens ;
+- les coulisses du FC Metz (billetterie, fan zone, tribune) ;
+- la vie étudiante à Nancy.
 
-Un lycéen nancéien, en terminale, dans sa chambre, sur Parcoursup, tard le soir. Il ferme l'ordinateur et regarde par la fenêtre la ville et le stade Marcel-Picot au loin.
+Fin : « Rentrée décalée en janvier · AMOS Nancy · Sans perdre une année ».
 
-Le film fait ensuite des allers-retours entre lui aujourd'hui et lui dans trois ans, avec le même geste à chaque raccord :
-- il lace ses chaussures pour son match du dimanche, puis lace ses chaussures de costume avant un pitch devant un club ;
-- il crie en tribune, puis prépare la fan zone en coulisses ;
+C'est le format qui a fait leur record TikTok, appliqué à Nancy. Matière : leurs vidéos Nancy et Metz, plus quelques plans d'amphi et de Nancy à tourner ou à générer.
+
+## Pub 3 : « Toi, dans trois ans » (signature, 45 s, les deux cibles)
+
+Un lycéen dans sa chambre à Nancy, tard le soir, sur Parcoursup. Il ferme l'ordinateur.
+
+Le film fait ensuite des allers-retours entre lui aujourd'hui et lui dans trois ans, avec le même geste à chaque raccord, et des lieux qui font rêver :
+- il lace ses baskets pour son match du dimanche, puis lace ses chaussures de costume avant un pitch au Palais des Sports, devant le SLUC ;
+- il traverse la place Stanislas en sweat, puis la traverse en costume, badge autour du cou, avant de prendre le train pour Luxembourg ou Paris ;
+- il crie en tribune, puis prépare la fan zone en coulisses un jour de match ;
 - il filme un match avec son téléphone, puis il est au bord du terrain, accrédité.
 
-Dernier plan : en toge au Parc des Princes, il lance son chapeau. Le chapeau retombe dans les mains du lycéen dans sa chambre. Texte final : « Ton avenir dans le sport commence à Nancy ».
+Dernier plan : il lance sa toque de diplômé, qui retombe dans les mains du lycéen dans sa chambre. Texte final : « Ton avenir dans le sport ne dépend pas d'un algorithme · AMOS Nancy ».
 
-- Atout : c'est le film qui raconte une histoire et donne « des étoiles dans les yeux », l'expression qu'utilise une ancienne élève dans les témoignages du site.
-- À prévoir : deux comédiens (le lycéen et l'étudiant, de préférence de vrais étudiants AMOS) et un petit tournage, ou bien des personnages et décors générés en IA, à valider ensemble.
+Il faudra deux comédiens, idéalement de vrais étudiants d'AMOS Nancy, et un petit tournage. Sinon, on peut générer certains plans avec l'IA.
