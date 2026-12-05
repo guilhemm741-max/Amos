@@ -183,7 +183,7 @@ Ce sont des arguments pour notre proposition, à présenter avec tact.
   - « l'école permettra aux étudiants de l'ESDAC » : copie d'une autre école du groupe ;
   - la gare est à « 5 minutes » d'un côté, « 8 minutes » de l'autre ;
   - la liste des formations diffère entre le carrousel et la FAQ.
-- **Deux comptes Instagram** : le site affiche @amos_nancy, alors que le lien pointe vers @amosschool_nancy.
+- **Mauvais nom de compte Instagram sur le site** : la page Nancy affiche « @amos_nancy », alors que le vrai compte est @amosschool_nancy (confirmé par le client).
 - **Peu de présence de Nancy** : 4 vidéos TikTok sur 244, et une seule vidéo campus, qui date de 2024 avec 1 300 vues.
 - **Aucune porte ouverte à Nancy** dans les prochaines dates affichées (jusqu'au 16 janvier 2027), alors que 12 autres campus en ont.
 - **Rien sur les formations IA** dans les vidéos, alors que c'est le nouveau positionnement de l'école (« Pionnier de la Sport Tech et de l'IA »).
