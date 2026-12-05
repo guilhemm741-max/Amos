@@ -35,8 +35,8 @@ Scénarios détaillés plan par plan : `concepts/SCENARIOS.md`. **Le client ne l
 |---|---|
 | Analyse du site (68 pages et 184 articles) | Faite : `bilan/ANALYSE_AMOS_NANCY.md` |
 | Analyse TikTok (244 vidéos, 24 regardées image par image) | Faite : même fichier, et `bilan/tiktok_amos.csv` |
-| **Relevé Instagram @amosschool_nancy** | **À FAIRE EN PREMIER** : `instagram/PROMPT_RELEVE_INSTAGRAM.md`, avec le Chrome du client connecté à Instagram (Claude in Chrome). Lecture seule |
-| Intégrer Instagram dans l'analyse | À faire après le relevé |
+| Relevé Instagram @amosschool_nancy | Fait le 5 décembre 2026 : `instagram/` (93 publications sur 94, 28 identifiées) |
+| Intégrer Instagram dans l'analyse | Fait : partie 8 de l'analyse, scénario du film 2 mis à jour |
 | Scénarios des deux pubs | Écrits, à faire valider |
 | Maquettes (storyboard illustré : images clés du motion design, vraies images pour le film) | À faire |
 | Musique | À demander au client |

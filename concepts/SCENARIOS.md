@@ -39,15 +39,19 @@ Règles communes, reprises des films Hexagoal :
 **Format principal** : 9:16, parce que toutes leurs vidéos sources sont verticales. La version 16:9 sera recadrée, avec un fond flouté si besoin.
 **Rôle** : montrer concrètement ce que font les étudiants, en vraies images, chapitre par chapitre.
 
-**Sources** : les vidéos du compte TikTok AMOS, en priorité celles de Nancy et de Metz. On demandera les rushes en haute définition et les vidéos Instagram de Nancy à l'école. Les sous-titres incrustés dans leurs vidéos seront évités ou recadrés.
+**Sources** :
+- les publications Instagram de @amosschool_nancy, relevées en décembre 2026 (`instagram/publications.csv`) : ce sont les meilleures images de Nancy ;
+- les vidéos du compte TikTok AMOS, en priorité celles de Nancy et de Metz.
+
+On demandera à l'école les rushes et les photos en haute définition. Les sous-titres incrustés dans leurs vidéos seront évités ou recadrés.
 
 | Temps | Chapitre | Images (sources) | Texte à l'écran |
 |---|---|---|---|
-| 0 à 4 s | Ouverture | Plan large de Nancy ou du campus (vidéo drone ACE Education Nancy), puis un étudiant qui entre dans un stade | AMOS Nancy |
-| 4 à 12 s | La vie étudiante | Journée de cohésion : foot bulles, padel, rires (vidéo Strasbourg, ou plans de Nancy fournis par l'école), étudiants en tribune au FC Metz | La rentrée, l'intégration |
-| 12 à 22 s | En cours, avec des pros | Masterclass avec des intervenants (France Judo, L'Équipe, Un Bon Maillot à Nancy), étudiants qui prennent des notes et posent des questions | Des cours avec ceux qui font le sport |
-| 22 à 34 s | Projets réels avec les clubs | Le défi nancéien : étudiants en costume qui pitchent devant les dirigeants du SLUC, de l'ASNL, du VNVB, du Metz Handball et de Koliseo, puis réactions du jury | Des missions pour les clubs du Grand Est |
-| 34 à 44 s | Jour de match | Expérience pédagogique au FC Metz : billetterie, montage de la fan zone, animation avec la mascotte, bord de terrain, puis tribune en fin de match | Billetterie, fan zone, coulisses |
+| 0 à 4 s | Ouverture | Plan large de Nancy (vidéo drone ou reel de balade jusqu'au campus), puis les étudiants en costume dans les gradins rouges du Palais des Sports (shooting Instagram de mars 2026) | AMOS Nancy |
+| 4 à 12 s | La vie étudiante | Journée de cohésion au VIDA Padel de Nancy, 120 étudiants (reel Instagram de novembre 2026, 9 236 vues), étudiants en tribune au FC Metz | La rentrée, l'intégration |
+| 12 à 22 s | En cours, avec des pros | Masterclass de la Ligue Grand Est de Rugby au COS Villers, puis initiation au rugby à 5 (Instagram, novembre 2025) ; masterclass Un Bon Maillot à Nancy ; étudiants qui prennent des notes | Des cours avec ceux qui font le sport |
+| 22 à 34 s | Projets réels avec les clubs | Le défi nancéien : étudiants en costume qui pitchent devant les dirigeants du SLUC, de l'ASNL, du VNVB, du Metz Handball et de Koliseo, puis réactions du jury ; signature du partenariat sur le parquet du Palais des Sports (Instagram, septembre 2026) | Des missions pour les clubs du Grand Est |
+| 34 à 44 s | Jour de match | Expérience pédagogique au FC Metz : billetterie, fan zone, mascotte dragon, bord de terrain (TikTok et carrousel Instagram de 20 photos) ; étudiants avec les joueurs de l'ASNL dans les coulisses de Marcel-Picot (Instagram de l'ASNL) | Billetterie, fan zone, coulisses |
 | 44 à 52 s | Les grands événements | Présentation du Tour de France avec A.S.O., Route du Rhum, Roland-Garros, Media Day du PSG Féminines, Demain le Sport avec L'Équipe | Les grands événements comme salle de classe |
 | 52 à 56 s | Le diplôme | Remise des diplômes au Parc des Princes : toges, sourires | Bac+3 et Bac+5, titres reconnus par l'État |
 | 56 à 60 s | Fin | Logo AMOS sur fond vert, adresse du campus, et en petit le bandeau des partenaires de Nancy (SLUC, ASNL, VNVB, FC Metz, Metz Handball) | AMOS Nancy · Hors Parcoursup · Rentrée en septembre et en janvier |
@@ -55,5 +59,5 @@ Règles communes, reprises des films Hexagoal :
 **Version courte de 30 s** : ouverture, projets avec les clubs, jour de match, grands événements, fin.
 
 **Points à valider** :
-- les plans hors Nancy (Paris, Strasbourg) sont utiles mais à remplacer par des images de Nancy si l'école en fournit ;
+- les plans hors Nancy (Paris) ne restent que pour les grands événements nationaux : Instagram fournit maintenant assez d'images de Nancy pour tout le reste ;
 - les visages des étudiants : ce sont leurs propres contenus publiés, mais l'école doit confirmer qu'elle peut les réutiliser dans une pub.
