@@ -18,19 +18,20 @@ Règles communes, reprises des films Hexagoal :
 | Temps | Image | Texte à l'écran |
 |---|---|---|
 | 0 à 3 s | Noir. Un trait de lumière verte dessine au sol les lignes d'un terrain en perspective, comme gravées dans de la glace | aucun |
-| 3 à 7 s | Le ballon du logo AMOS, en verre, tombe au centre du terrain. Au rebond, sur le premier coup de basse, une onde parcourt la glace | Depuis 2005, la 1ère école de sport business |
-| 7 à 11 s | Le terrain se relève et devient une carte de France en verre. 16 points s'allument (les campus), puis la caméra plonge vers le Grand Est | 16 campus en France et en Espagne |
+| 3 à 7 s | Le ballon du logo AMOS, en verre, tombe au centre du terrain. Au rebond, sur le premier coup de basse, une onde parcourt la glace | Ton avenir dans le sport commence à Nancy |
+| 7 à 11 s | Une interface en verre façon Parcoursup (« En attente… ») se fissure comme de la glace et vole en éclats sur le coup de basse suivant | Hors Parcoursup · Réponse sous 72 h |
 | 11 à 15 s | Nancy se dessine en lignes de lumière : la place Stanislas et ses grilles dorées, la gare, puis un repère qui se pose rue Notre-Dame | AMOS Nancy, au cœur de la ville |
 | 15 à 21 s | Trois cartes de verre sortent du sol et pivotent face caméra, une par temps fort : les trois formations du campus | Bachelor IA & Sport Business · MSc AI for Sports · Parcours Sportif Haut Niveau |
 | 21 à 26 s | Les cartes se fondent en flux de données qui tournent autour du ballon. Trois chiffres prennent du volume, un par temps | 85 % d'insertion · 1 500 entreprises partenaires · Alternance dès la 3e année |
-| 26 à 30 s | Un voile de verre presque transparent : les logos des partenaires de Nancy apparaissent en fondu, à taille égale et dans leurs couleurs d'origine (SLUC Nancy Basket, AS Nancy Lorraine, VNVB, FC Metz) | Des projets réels avec les clubs du Grand Est |
-| 30 à 35 s | Tout se rassemble dans le ballon, qui se pose dans le logo AMOS. Lumière finale | Toujours un coup d'avance · Rentrée septembre 2027 · Candidatures ouvertes |
+| 26 à 30 s | Les écrans du Palais des Sports et d'un stade se dessinent en verre : des silhouettes en costume pitchent devant un jury | Des projets réels avec les clubs du Grand Est |
+| 30 à 35 s | Tout se rassemble dans le ballon, qui se pose dans le logo AMOS. En bas de l'image, en petit, sur un voile blanc presque transparent : les logos du SLUC Nancy Basket, de l'AS Nancy Lorraine, du VNVB, du FC Metz et du Metz Handball, à taille égale et dans leurs couleurs d'origine | AMOS Nancy · Rentrées en septembre et en janvier · Candidatures ouvertes |
 
 **Version 9:16** : mêmes scènes recadrées ; la carte de France et les cartes de formations sont empilées verticalement.
 
 **Points à valider** :
 - l'usage des logos de clubs, à demander à AMOS pour la diffusion ;
 - les chiffres de 2025, à mettre à jour s'ils publient ceux de 2026.
+- la rentrée de janvier 2028 : le site n'annonce pour l'instant que celle de janvier 2027.
 
 ## Film 2 : « Une année à AMOS Nancy » (film classique)
 
@@ -49,7 +50,7 @@ Règles communes, reprises des films Hexagoal :
 | 34 à 44 s | Jour de match | Expérience pédagogique au FC Metz : billetterie, montage de la fan zone, animation avec la mascotte, bord de terrain, puis tribune en fin de match | Billetterie, fan zone, coulisses |
 | 44 à 52 s | Les grands événements | Présentation du Tour de France avec A.S.O., Route du Rhum, Roland-Garros, Media Day du PSG Féminines, Demain le Sport avec L'Équipe | Les grands événements comme salle de classe |
 | 52 à 56 s | Le diplôme | Remise des diplômes au Parc des Princes : toges, sourires | Bac+3 et Bac+5, titres reconnus par l'État |
-| 56 à 60 s | Fin | Logo AMOS sur fond vert, adresse du campus | AMOS Nancy · Rentrée septembre 2027 · Candidatures ouvertes |
+| 56 à 60 s | Fin | Logo AMOS sur fond vert, adresse du campus, et en petit le bandeau des partenaires de Nancy (SLUC, ASNL, VNVB, FC Metz, Metz Handball) | AMOS Nancy · Hors Parcoursup · Rentrée en septembre et en janvier |
 
 **Version courte de 30 s** : ouverture, projets avec les clubs, jour de match, grands événements, fin.
 
