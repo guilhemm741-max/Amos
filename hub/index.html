@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Hub Center · AMOS Nancy</title>
+<style>
+  :root { --vert:#18774A; --vertc:#3ee39a; --fond:#0a0f0c; --carte:#111a15; --ligne:#1f2e26; --texte:#eef4f0; --doux:#9db3a6; }
+  * { box-sizing:border-box; }
+  html,body { margin:0; background:var(--fond); color:var(--texte); font-family:"Segoe UI","Helvetica Neue",Helvetica,Arial,sans-serif; }
+  body { min-height:100vh; display:flex; flex-direction:column; }
+
+  header { display:flex; align-items:center; gap:16px; padding:16px 24px; border-bottom:1px solid var(--ligne); }
+  .logo { background:var(--vert); color:#fff; font-weight:700; letter-spacing:.06em; padding:6px 12px; border-radius:4px; font-size:18px; }
+  header h1 { margin:0; font-size:20px; font-weight:600; }
+  header p { margin:2px 0 0; color:var(--doux); font-size:13px; }
+  .live { margin-left:auto; display:flex; align-items:center; gap:8px; color:var(--doux); font-size:13px; }
+  .live i { width:9px; height:9px; border-radius:50%; background:var(--vertc); box-shadow:0 0 10px var(--vertc); animation:pulse 1.6s infinite; }
+  @keyframes pulse { 50% { opacity:.3; } }
+
+  main { flex:1; display:grid; grid-template-columns:minmax(0,1fr) 400px; gap:20px; padding:20px 24px; }
+  @media (max-width:1100px){ main { grid-template-columns:1fr; } }
+
+  /* ---- Scène ---- */
+  .scene-wrap { background:var(--carte); border:1px solid var(--ligne); border-radius:16px; overflow:hidden; align-self:start; }
+  .scene { position:relative; width:100%; aspect-ratio:16/9; background:#0d1511 center/cover no-repeat; }
+  .sprite { position:absolute; background-size:contain; background-repeat:no-repeat; background-position:center bottom; pointer-events:none; }
+  .tag { position:absolute; transform:translate(-50%,-100%); display:flex; align-items:center; gap:7px; white-space:nowrap;
+    background:rgba(10,15,12,.88); border:1px solid rgba(62,227,154,.35); border-radius:999px; padding:5px 11px 5px 9px;
+    font-size:clamp(10px,1.05vw,13px); font-weight:600; box-shadow:0 6px 18px rgba(0,0,0,.45); }
+  .dot { width:9px; height:9px; border-radius:50%; background:#6b7a72; flex:none; }
+  .en-cours .dot, .dot.en-cours { background:var(--vertc); box-shadow:0 0 8px var(--vertc); animation:pulse 1.2s infinite; }
+  .done .dot, .dot.done { background:#fff; box-shadow:0 0 8px #fff; }
+  .synth { position:absolute; transform:translate(-50%,-50%); text-align:center; font-weight:700; color:#fff; text-shadow:0 2px 12px rgba(0,0,0,.6); }
+  .synth b { display:block; font-size:clamp(18px,2.6vw,34px); color:var(--vertc); }
+  .synth span { font-size:clamp(9px,.9vw,12px); font-weight:500; opacity:.85; }
+  .legende { display:flex; gap:18px; padding:12px 16px; font-size:13px; color:var(--doux); border-top:1px solid var(--ligne); flex-wrap:wrap; }
+  .legende span { display:flex; align-items:center; gap:6px; }
+  .attente-img { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; color:var(--doux); font-size:15px; }
+
+  /* ---- Colonne de droite ---- */
+  aside { display:flex; flex-direction:column; gap:14px; }
+  .resume { background:linear-gradient(135deg,#123a27,#0f1d16); border:1px solid #1f5a3d; border-radius:16px; padding:16px 18px; }
+  .resume .k { font-size:13px; color:#bfe3cf; }
+  .resume .v { font-size:30px; font-weight:700; margin:2px 0 8px; }
+  .barre { height:8px; background:#0b1410; border-radius:5px; overflow:hidden; }
+  .barre i { display:block; height:100%; width:0; background:linear-gradient(90deg,var(--vert),var(--vertc)); transition:width .8s; }
+
+  .agent { background:var(--carte); border:1px solid var(--ligne); border-radius:14px; padding:14px 16px; }
+  .agent.done { border-color:#2e6b4b; }
+  .agent .haut { display:flex; align-items:center; gap:10px; }
+  .avatar { width:34px; height:34px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-weight:700; color:#fff; flex:none; }
+  .agent h3 { margin:0; font-size:16px; font-weight:600; }
+  .etat { margin-left:auto; font-size:12px; padding:3px 10px; border-radius:999px; background:#1c2721; color:var(--doux); white-space:nowrap; }
+  .agent.en-cours .etat { background:#163d2a; color:#a8f5cf; }
+  .agent.done .etat { background:var(--vert); color:#fff; }
+  .role { font-size:13px; color:var(--doux); margin:8px 0 10px; line-height:1.45; }
+  .maintenant { font-size:14px; line-height:1.4; background:#0c1310; border-left:3px solid var(--vertc); padding:8px 10px; border-radius:6px; }
+  .maintenant small { display:block; color:var(--doux); font-size:12px; margin-bottom:2px; }
+  .meta { display:flex; justify-content:space-between; font-size:12px; color:var(--doux); margin-top:8px; }
+  .livs { margin-top:8px; display:flex; flex-wrap:wrap; gap:6px; }
+  .liv { font-size:12px; padding:3px 9px; border-radius:6px; background:#18231d; color:#c9d8cf; }
+  .liv.ok { background:#1d4a33; color:#d6ffe9; }
+
+  .journal { background:var(--carte); border:1px solid var(--ligne); border-radius:14px; padding:14px 16px; }
+  .journal h2 { margin:0 0 8px; font-size:14px; font-weight:600; color:var(--doux); text-transform:uppercase; letter-spacing:.08em; }
+  .journal ul { list-style:none; margin:0; padding:0; max-height:260px; overflow:auto; }
+  .journal li { display:flex; gap:10px; font-size:13px; padding:6px 0; border-bottom:1px solid #18231d; line-height:1.35; }
+  .journal time { color:var(--doux); font-variant-numeric:tabular-nums; flex:none; }
+  footer { padding:10px 24px 18px; color:var(--doux); font-size:12px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">AMOS</div>
+  <div><h1>Hub Center · Nancy</h1><p>Diagnostic de la communication et préparation de la pub de la rentrée 2027-28</p></div>
+  <div class="live"><i></i><span id="maj">connexion…</span></div>
+</header>
+
+<main>
+  <section class="scene-wrap">
+    <div class="scene" id="scene"><div class="attente-img" id="attente">Rendu de la scène en cours dans Blender…</div></div>
+    <div class="legende">
+      <span><i class="dot en-cours"></i> au travail</span>
+      <span><i class="dot done"></i> terminé</span>
+      <span><i class="dot"></i> en attente</span>
+      <span style="margin-left:auto">Inscrits en Bachelor 1 à Nancy : 29 en 2025-26, <b style="color:#fff">9 en 2026-27</b></span>
+    </div>
+  </section>
+
+  <aside>
+    <div class="resume">
+      <div class="k">Avancement global</div>
+      <div class="v" id="global">0 %</div>
+      <div class="barre"><i id="globalBarre"></i></div>
+    </div>
+    <div id="agents"></div>
+    <div class="journal"><h2>Journal en direct</h2><ul id="journal"></ul></div>
+  </aside>
+</main>
+<footer>Mise à jour automatique toutes les 5 secondes · scène 3D rendue avec Blender</footer>
+
+<script>
+const EQUIPE = {
+  moi: { nom:"Chef de projet", lettre:"C", couleur:"#202060" },
+  a0:  { nom:"Veille Instagram", lettre:"1", couleur:"#18774A" },
+  a1:  { nom:"Concurrent WIN", lettre:"2", couleur:"#00695B" },
+  a2:  { nom:"Audit du site", lettre:"3", couleur:"#2c8f60" },
+};
+const ETATS = { "terminé":"done", "en cours":"en-cours" };
+const IMG = "blender/out/";
+let POS = null, CADRES = null, frame = 0;
+const sprites = {}, tags = {}, etatDe = {};
+const journal = [], vus = {};
+
+function propre(t){
+  if(!t) return "";
+  t = t.replace(/[A-Z]:\\[^\s:]*\\([^\\\s]+)/g, "$1").replace(/\/[^\s]*\/([^\/\s]+)/g, "$1");
+  return t.length > 90 ? t.slice(0, 88) + "…" : t;
+}
+function heure(){ return new Date().toLocaleTimeString("fr-FR", { hour:"2-digit", minute:"2-digit", second:"2-digit" }); }
+
+// ----- Scène Blender -----
+async function initScene(){
+  try {
+    POS = await (await fetch(IMG + "positions.json?t=" + Date.now())).json();
+    CADRES = await (await fetch(IMG + "cadres.json?t=" + Date.now())).json();
+  } catch(e){
+    const sc0 = document.getElementById("scene"), at = document.getElementById("attente");
+    sc0.style.backgroundImage = `url(${IMG}fond.png)`;
+    if (at) at.innerHTML = '<span style="background:rgba(10,15,12,.85);padding:8px 14px;border-radius:999px">Personnages en cours de rendu dans Blender…</span>';
+    setTimeout(initScene, 15000); return;
+  }
+  const sc = document.getElementById("scene");
+  sc.style.backgroundImage = `url(${IMG}fond.png)`;
+  document.getElementById("attente").remove();
+  for (const id of Object.keys(EQUIPE)) {
+    const c = CADRES[id]; if (!c) continue;
+    const s = document.createElement("div"); s.className = "sprite";
+    Object.assign(s.style, { left:c.x+"%", top:c.y+"%", width:c.w+"%", height:c.h+"%" });
+    sc.appendChild(s); sprites[id] = s;
+    const p = POS[id];
+    const t = document.createElement("div"); t.className = "tag";
+    t.style.left = p.tete_x + "%"; t.style.top = (p.tete_y + 2.5) + "%";
+    t.innerHTML = `<i class="dot"></i>${EQUIPE[id].nom}`;
+    sc.appendChild(t); tags[id] = t;
+    // préchargement
+    for (const e of ["travail","fete","attente"]) for (let i=0;i<16;i++) new Image().src = `${IMG}${id}_${e}_${String(i).padStart(2,"0")}.png`;
+  }
+  const s = document.createElement("div"); s.className = "synth"; s.id = "synth";
+  s.style.left = POS.synthese.x + "%"; s.style.top = POS.synthese.y + "%";
+  s.innerHTML = `<b id="synthPct">0 %</b><span>synthèse</span>`;
+  sc.appendChild(s);
+  setInterval(anime, 90);
+}
+function anime(){
+  frame = (frame + 1) % 16;
+  for (const id in sprites) {
+    const e = etatDe[id] === "done" ? "fete" : etatDe[id] === "en-cours" ? "travail" : "attente";
+    sprites[id].style.backgroundImage = `url(${IMG}${id}_${e}_${String(frame).padStart(2,"0")}.png)`;
+  }
+}
+
+// ----- Données -----
+function carte(id, titre, role, etat, maintenant, meta, livs){
+  const cls = ETATS[etat] || "";
+  return `<div class="agent ${cls}">
+    <div class="haut"><div class="avatar" style="background:${EQUIPE[id].couleur}">${EQUIPE[id].lettre}</div>
+      <h3>${titre}</h3><span class="etat">${etat}</span></div>
+    <div class="role">${role}</div>
+    <div class="maintenant"><small>${etat === "terminé" ? "Résultat" : "En ce moment"}</small>${maintenant || "Démarrage…"}</div>
+    <div class="meta">${meta}</div>
+    ${livs ? `<div class="livs">${livs}</div>` : ""}
+  </div>`;
+}
+function applique(H){
+  document.getElementById("maj").textContent = "en direct · " + H.maj;
+  const html = []; let ok = 0, tot = 0;
+  const moi = H.moi || {};
+  const etatMoi = moi.etat || "en cours";
+  etatDe.moi = ETATS[etatMoi] || "";
+  html.push(carte("moi", "Chef de projet", "Pilote l'équipe, analyse le TikTok d'AMOS, écrit la synthèse et prépare la pub", etatMoi,
+    propre(moi.tache), `Transcriptions ${moi.transcriptions || "-"}`, ""));
+  journalise("moi", moi.tache);
+  (H.agents || []).forEach((a, i) => {
+    const id = "a" + i;
+    etatDe[id] = ETATS[a.etat] || "";
+    const n = a.livrables.filter(l => l.ok).length; ok += n; tot += a.livrables.length;
+    const livs = a.livrables.map(l => `<span class="liv ${l.ok ? "ok" : ""}">${l.ok ? "✓" : "○"} ${l.nom}</span>`).join("");
+    const meta = `<span>${a.actions} actions</span><span>${a.etat === "en cours" && a.age != null ? "il y a " + a.age + " s" : ""}</span>`;
+    html.push(carte(id, a.nom, a.role, a.etat, a.etat === "terminé" ? "Livrable déposé, en attente de la synthèse" : propre(a.derniere), meta, livs));
+    journalise(id, a.etat === "terminé" ? "a terminé sa mission" : a.derniere);
+  });
+  document.getElementById("agents").innerHTML = html.join("");
+  const pct = tot ? Math.round(100 * ok / tot) : 0;
+  document.getElementById("global").textContent = pct + " %";
+  document.getElementById("globalBarre").style.width = pct + "%";
+  const sp = document.getElementById("synthPct"); if (sp) sp.textContent = pct + " %";
+  for (const id in tags) tags[id].className = "tag " + (etatDe[id] || "");
+  document.getElementById("journal").innerHTML = journal.slice(0, 40).map(j =>
+    `<li><time>${j.h}</time><span><b style="color:${EQUIPE[j.id].couleur === "#202060" ? "#9aa6ff" : "#7fe7b4"}">${EQUIPE[j.id].nom}</b> · ${j.t}</span></li>`).join("");
+}
+function journalise(id, t){
+  t = propre(t); if (!t || vus[id] === t) return;
+  vus[id] = t; journal.unshift({ id, t, h: heure() });
+}
+function charge(){
+  const s = document.createElement("script"); s.src = "hub.js?t=" + Date.now();
+  s.onload = () => { if (window.HUB) applique(window.HUB); s.remove(); };
+  s.onerror = () => s.remove();
+  document.body.appendChild(s);
+}
+initScene(); charge(); setInterval(charge, 5000);
+</script>
+</body>
+</html>
